@@ -1,6 +1,6 @@
 cask "stremio-native" do
-  version "2.1.2,27-213-1-9ec534dc9673"
-  sha256 "dcb641b5dc63d7b0c282844c0087d0566cfb6864b623c3a06dfb295a06f7ad02"
+  version "2.1.3,28-214-1-b95c367467cf"
+  sha256 "f0b346bdc55d2b1568fe5dd1c5aea7f102ab371b6843c7618be4af77085bdba1"
 
   url "https://dl.strem.io/apple/macos/release/Stremio-#{version.csv.first}-#{version.csv.second}.zip"
   name "Stremio Native"
